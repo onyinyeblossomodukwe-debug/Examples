@@ -1,0 +1,344 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "main",
+            "request": "launch",
+            "mainClass": "food.main",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "Food",
+            "request": "launch",
+            "mainClass": "Food",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "food.Main",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "RegistrationForm",
+            "request": "launch",
+            "mainClass": "java_gui.RegistrationForm",
+            "projectName": "Java_Prj_1_85429b74",
+            "vmArgs": "--module-path C:/Users/Blossom/Downloads/openjfx-17.0.16_windows-x64_bin-sdk/javafx-sdk-17.0.16/lib --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "ConnectToDatabase",
+            "request": "launch",
+            "mainClass": "jdbc.ConnectToDatabase",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "List2",
+            "request": "launch",
+            "mainClass": "Assessment.List2",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "My_runnable",
+            "request": "launch",
+            "mainClass": "My_runnable.My_runnable",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "MyThred",
+            "request": "launch",
+            "mainClass": "My_runnable.MyThred",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "DeSerialize",
+            "request": "launch",
+            "mainClass": "File_input_output.DeSerialize",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "Employee",
+            "request": "launch",
+            "mainClass": "File_input_output.Employee",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "ArrayDeclaration",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayDeclaration",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "ArrayDuplicate",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayDuplicate",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "ArrayReverse",
+            "request": "launch",
+            "mainClass": "Arrays.ArrayReverse",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "MultiArrays",
+            "request": "launch",
+            "mainClass": "Arrays.MultiArrays",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "Conditions",
+            "request": "launch",
+            "mainClass": "Conditions.Conditions",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "JCondtions",
+            "request": "launch",
+            "mainClass": "Conditions.JCondtions",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "BooleanExample",
+            "request": "launch",
+            "mainClass": "Examples.BooleanExample",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "Converter",
+            "request": "launch",
+            "mainClass": "Examples.Converter",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "DeclaringVariables",
+            "request": "launch",
+            "mainClass": "Examples.DeclaringVariables",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "ExampleDate",
+            "request": "launch",
+            "mainClass": "Examples.ExampleDate",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "GradeExample",
+            "request": "launch",
+            "mainClass": "Examples.GradeExample",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "Library",
+            "request": "launch",
+            "mainClass": "Examples.Library",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Examples.Main",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "StaticExample",
+            "request": "launch",
+            "mainClass": "Examples.StaticExample",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "StringVaraible",
+            "request": "launch",
+            "mainClass": "Examples.StringVaraible",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "TemperatureVariable",
+            "request": "launch",
+            "mainClass": "Examples.TemperatureVariable",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "Time3",
+            "request": "launch",
+            "mainClass": "Examples.Time3",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "Main(1)",
+            "request": "launch",
+            "mainClass": "Exceptions.Main",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "ReadFile",
+            "request": "launch",
+            "mainClass": "File_input_output.ReadFile",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "WriteBinaryFiles",
+            "request": "launch",
+            "mainClass": "File_input_output.WriteBinaryFiles",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "WriteFile",
+            "request": "launch",
+            "mainClass": "File_input_output.WriteFile",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "Box",
+            "request": "launch",
+            "mainClass": "Generics.Box",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "InstanceOf",
+            "request": "launch",
+            "mainClass": "Generics.InstanceOf",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "Main(2)",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "MyClass",
+            "request": "launch",
+            "mainClass": "Packages.MyClass",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "Parrot",
+            "request": "launch",
+            "mainClass": "Parrot",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "Test1",
+            "request": "launch",
+            "mainClass": "Test1",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "HashMap5",
+            "request": "launch",
+            "mainClass": "Utils.HashMap5",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "AgeChecker",
+            "request": "launch",
+            "mainClass": "assignment_1.AgeChecker",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "Sychronized",
+            "request": "launch",
+            "mainClass": "assignment_1.Sychronized",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "VehicleManager",
+            "request": "launch",
+            "mainClass": "assignment_1.VehicleManager",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "Converter(1)",
+            "request": "launch",
+            "mainClass": "java_expressions.Converter",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "FinalConst",
+            "request": "launch",
+            "mainClass": "java_expressions.FinalConst",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "Loop1",
+            "request": "launch",
+            "mainClass": "java_expressions.Loop1",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "MaxMin",
+            "request": "launch",
+            "mainClass": "java_expressions.MaxMin",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "ReuturnBreak",
+            "request": "launch",
+            "mainClass": "java_expressions.ReuturnBreak",
+            "projectName": "Java_Prj_1_85429b74"
+        },
+        {
+            "type": "java",
+            "name": "expression",
+            "request": "launch",
+            "mainClass": "java_expressions.expression",
+            "projectName": "Java_Prj_1_85429b74"
+        }
+    ]
+}
